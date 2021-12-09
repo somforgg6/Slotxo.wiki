@@ -1,0 +1,1 @@
+![](https://ambsuperslot.com/)
